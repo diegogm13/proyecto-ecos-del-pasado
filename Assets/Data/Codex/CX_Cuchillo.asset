@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 436bb2fc3f422e24fa2ae9e75b60f7a1, type: 3}
+  m_Name: CX_Cuchillo
+  m_EditorClassIdentifier: Assembly-CSharp::Ecos.Data.CodexEntry
+  id: cuchillo
+  title: Cuchillo de obsidiana
+  usage: Cortar lianas; ataque mejorado.
+  culturalNote: "La obsidiana es un vidrio volc\xE1nico de filo muy agudo. No existe
+    en Yucat\xE1n: llegaba por comercio desde tierras altas lejanas, por eso era
+    valiosa. Con ella se hac\xEDan navajas y cuchillos para cortar, tallar y preparar
+    alimentos."
+  illustration: {fileID: 21300000, guid: 86d93ecc7a707ca49b76e36d7136b420, type: 3}
+  scoreOnDiscover: 100

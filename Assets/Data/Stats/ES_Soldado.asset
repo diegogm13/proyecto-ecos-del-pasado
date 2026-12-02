@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea3535c86a12ae845b3ede2705f3f232, type: 3}
+  m_Name: ES_Soldado
+  m_EditorClassIdentifier: Assembly-CSharp::Ecos.Data.EnemyStats
+  displayName: Soldado
+  maxHealth: 80
+  damage: 25
+  attackRange: 0.9
+  attackCooldown: 1.2
+  detectionRadius: 5
+  visionAngle: 70
+  alertTime: 1.5
+  loseSightTime: 2.5
+  stationary: 0
+  patrolSpeed: 1.5
+  chaseSpeed: 3.3
+  waypointWait: 1.2
+  onDefeat: 1
+  stunDuration: 10
+  fleeDistance: 8
+  scoreOnDefeat: 200

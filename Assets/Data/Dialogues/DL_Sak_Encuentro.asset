@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f8f29ff05edea8478227708bde4343a, type: 3}
+  m_Name: DL_Sak_Encuentro
+  m_EditorClassIdentifier: Assembly-CSharp::Ecos.Data.DialogueData
+  lines:
+  - speaker: Sak Nikte'
+    text: "Ba'ax ka wa'alik? \xBFDe d\xF3nde vienes con esa ropa tan extra\xF1a?"
+    thought: 0
+  - speaker: Emiliano
+    text: "Yo\u2026 no s\xE9 c\xF3mo llegu\xE9 aqu\xED."
+    thought: 0
+  - speaker: Sak Nikte'
+    text: "Eso que cargas es un luch, una j\xEDcara. Sirve para llevar agua. Mira,
+      as\xED se llena."
+    thought: 0
+  identifies: {fileID: 11400000, guid: 5645dd0f5e6afe141b759873a6250b6e, type: 2}
+  givesItem: {fileID: 0}
+  givesAmount: 1
+  completesQuest: {fileID: 11400000, guid: dfc530233498a62449564f6f6165a1cd, type: 2}
+  startsQuest: {fileID: 11400000, guid: 29904b529e574b9479d11bfb9d82c132, type: 2}

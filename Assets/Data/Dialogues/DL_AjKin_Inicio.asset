@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f8f29ff05edea8478227708bde4343a, type: 3}
+  m_Name: DL_AjKin_Inicio
+  m_EditorClassIdentifier: Assembly-CSharp::Ecos.Data.DialogueData
+  lines:
+  - speaker: Aj K'in Balam
+    text: "Ese jade es un fragmento de un objeto que se rompi\xF3. Con sus tres partes
+      se activa el regreso en el cenote sagrado."
+    thought: 0
+  - speaker: Aj K'in Balam
+    text: 'Busca los otros dos: uno en la cueva oscura, al oeste, y otro al fondo
+      del cenote profundo, al este.'
+    thought: 0
+  - speaker: Aj K'in Balam
+    text: "Para la cueva necesitas la antorcha del guardi\xE1n; para el cenote, la
+      cuerda del pescador."
+    thought: 0
+  identifies: {fileID: 11400000, guid: b85510e49bf28e948bcdead3236576fb, type: 2}
+  givesItem: {fileID: 0}
+  givesAmount: 1
+  completesQuest: {fileID: 11400000, guid: 8086dcedd2e32004f89d80407405cb66, type: 2}
+  startsQuest: {fileID: 0}

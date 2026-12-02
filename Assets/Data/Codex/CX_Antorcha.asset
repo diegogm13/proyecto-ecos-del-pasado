@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 436bb2fc3f422e24fa2ae9e75b60f7a1, type: 3}
+  m_Name: CX_Antorcha
+  m_EditorClassIdentifier: Assembly-CSharp::Ecos.Data.CodexEntry
+  id: antorcha
+  title: Antorcha de ocote
+  usage: Iluminar cuevas; ahuyentar jaguares.
+  culturalNote: "El ocote es madera de pino rica en resina, que arde con facilidad
+    y durante mucho tiempo. Con astillas de ocote se hac\xEDan antorchas para iluminar
+    caminos de noche, casas y cuevas. Por su valor, tambi\xE9n se intercambiaba entre
+    regiones."
+  illustration: {fileID: 21300000, guid: c3d88f2fde10254429872b63c1e28af2, type: 3}
+  scoreOnDiscover: 100

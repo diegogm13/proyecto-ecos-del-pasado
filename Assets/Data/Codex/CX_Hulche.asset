@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 436bb2fc3f422e24fa2ae9e75b60f7a1, type: 3}
+  m_Name: CX_Hulche
+  m_EditorClassIdentifier: Assembly-CSharp::Ecos.Data.CodexEntry
+  id: hulche
+  title: Hul'che (lanzadardos)
+  usage: Cazar y defenderse a distancia.
+  culturalNote: "El hul'che es un propulsor de madera: alarga el brazo y permite
+    lanzar dardos con m\xE1s fuerza y a mayor distancia. Es una de las armas de caza
+    m\xE1s antiguas de Mesoam\xE9rica, anterior incluso al arco."
+  illustration: {fileID: 0}
+  scoreOnDiscover: 100

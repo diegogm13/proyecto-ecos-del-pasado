@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f8f29ff05edea8478227708bde4343a, type: 3}
+  m_Name: DL_Sed
+  m_EditorClassIdentifier: Assembly-CSharp::Ecos.Data.DialogueData
+  lines:
+  - speaker: Emiliano
+    text: Tengo mucha sed.
+    thought: 0
+  - speaker: Emiliano
+    text: "Escucho agua\u2026 creo que viene del este. Seguir\xE9 ese camino blanco."
+    thought: 1
+  identifies: {fileID: 0}
+  givesItem: {fileID: 0}
+  givesAmount: 1
+  completesQuest: {fileID: 0}
+  startsQuest: {fileID: 0}

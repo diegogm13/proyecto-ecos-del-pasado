@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 436bb2fc3f422e24fa2ae9e75b60f7a1, type: 3}
+  m_Name: CX_Hacha
+  m_EditorClassIdentifier: Assembly-CSharp::Ecos.Data.CodexEntry
+  id: hacha
+  title: Hacha de pedernal
+  usage: "Cortar le\xF1a y abrir paso en la selva."
+  culturalNote: "El pedernal es una piedra dura que, al tallarse, deja filos cortantes.
+    Unida a un mango de madera formaba un hacha para cortar ramas y le\xF1a. Los
+    mayas no usaban metal en sus herramientas de todos los d\xEDas: la piedra tallada
+    era su tecnolog\xEDa."
+  illustration: {fileID: 21300000, guid: ee7574063a0b6e244a96841af429cd5d, type: 3}
+  scoreOnDiscover: 100
